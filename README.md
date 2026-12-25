@@ -18,12 +18,13 @@ React · Next.js · JavaScript · Tailwind CSS · shadcn/ui · Zustand · TanSta
 [Live](https://oralink.vercel.app/) · [Code](https://github.com/You-s-sef24/oralink)
 
 **Runic**: multi-category e-commerce store for portraits, frames, automotive shelves and tech accessories, with delivery across Egypt. React admin panel for products, orders and shipping, backed by an Express and MongoDB API.
-[Admin panel](https://runic-admin.vercel.app/) · [API](https://github.com/You-s-sef24/RunicAPI) · [Storefront code](https://github.com/You-s-sef24/runic-full)
+[Live](https://runic-nu.vercel.app/) · [Admin panel](https://runic-admin.vercel.app/) · [API](https://github.com/You-s-sef24/RunicAPI) · [Code](https://github.com/You-s-sef24/runic-full)
+
+**Ravy**: furniture e-commerce store for the Ravy Home brand, built with Next.js, Express and MongoDB, including a React admin panel for products, shipping and orders. Freelance client work; the source is owned by the client.
+[Live](https://ravy-one.vercel.app/)
 
 **Cima Zone**: movie discovery app on the TMDB API with genre browsing, search, actor profiles and persistent favourites and watch-later lists.
 [Live](https://cima-zone.vercel.app/) · [Code](https://github.com/You-s-sef24/cima-zone)
 
 **Stance Festival**: landing page for a car event run by El Seba3y, sponsored by Ashrafc and the Ministry of Youth and Sports.
 [Live](https://stance-festival.vercel.app/) · [Code](https://github.com/You-s-sef24/stance-festival)
-
-**Ravy**: furniture e-commerce store for the Ravy Home brand, built with Next.js, Express and MongoDB, including a React admin panel for products, shipping and orders. Freelance client work; the source is owned by the client, so there is no public repository.
